@@ -1,0 +1,14 @@
+{
+  "name": "wechat-order-parser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WeChat OCR order text → structured table (CSV/HTML)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "server": "node src/server.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
