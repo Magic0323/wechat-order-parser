@@ -1,6 +1,6 @@
 # WeChat Order Parser
 
-微信订单消息解析器 — 将 [wechat-ocr](https://github.com/magic3007/wechat-ocr) 捕获的微信聊天记录解析为结构化销售表格。
+微信订单消息解析器 — 将 [wechat-ocr](https://github.com/Magic0323/wechat-ocr) 捕获的微信聊天记录解析为结构化销售表格。
 
 > 微信消息 → OCR 截图 → CSV 导出 → **本工具解析** → 可编辑表格 → 导出 Excel
 
